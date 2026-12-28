@@ -1,0 +1,11 @@
+{
+  "name": "maheen-skills",
+  "owner": { "name": "maheen-sajjad" },
+  "plugins": [
+    {
+      "name": "make-reel",
+      "source": "./plugins/make-reel",
+      "description": "Turn any project into branded 9:16 text-driven reels for Shorts, Reels, TikTok and LinkedIn."
+    }
+  ]
+}

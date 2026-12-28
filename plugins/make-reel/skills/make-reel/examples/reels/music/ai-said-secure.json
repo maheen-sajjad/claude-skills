@@ -1,0 +1,44 @@
+{
+ "model_id": "music_v1",
+ "composition_plan": {
+  "positive_global_styles": ["instrumental", "modern tech electronic", "124 bpm", "sleek", "suspenseful then punchy", "glitchy synth textures", "social media reel"],
+  "negative_global_styles": ["vocals", "slow", "ambient wash", "acoustic", "orchestral", "long intro", "sad"],
+  "sections": [
+   {
+    "section_name": "Confident AI",
+    "positive_local_styles": ["starts immediately", "light cheerful synth plucks", "soft kick", "naive and overconfident mood"],
+    "negative_local_styles": ["fade in", "silence"],
+    "duration_ms": 3000,
+    "lines": []
+   },
+   {
+    "section_name": "Reveal",
+    "positive_local_styles": ["record-stop style cut then dark bass drop", "tense glitchy synths", "heavy kick", "unsettling"],
+    "negative_local_styles": ["new tempo", "silence"],
+    "duration_ms": 5000,
+    "lines": []
+   },
+   {
+    "section_name": "Test it",
+    "positive_local_styles": ["driving four on the floor", "punchy synth bass", "focused and determined", "rhythmic stabs"],
+    "negative_local_styles": ["breakdown", "new tempo"],
+    "duration_ms": 6000,
+    "lines": []
+   },
+   {
+    "section_name": "Payoff",
+    "positive_local_styles": ["bright confident chords", "uplifting resolve", "snare build at the end"],
+    "negative_local_styles": ["silence", "new tempo"],
+    "duration_ms": 3000,
+    "lines": []
+   },
+   {
+    "section_name": "End",
+    "positive_local_styles": ["one final bright hit on beat one", "reverb tail ringing out"],
+    "negative_local_styles": ["drums continuing", "abrupt cut"],
+    "duration_ms": 3000,
+    "lines": []
+   }
+  ]
+ }
+}

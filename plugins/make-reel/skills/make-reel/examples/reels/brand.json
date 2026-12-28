@@ -1,0 +1,17 @@
+{
+  "_source": "colours and fonts taken from reaprotect.com's CSS; logo = the site's mark.svg",
+  "name": "ReaProtect",
+  "logo": "brand/logo.svg",
+  "fonts": { "head": "Chivo", "mono": "IBM Plex Mono" },
+  "colors": {
+    "paper": "#F5F2EB",
+    "ink": "#14171B",
+    "dark": "#111B3F",
+    "brand": "#2845DB",
+    "accent": "#DCFF69",
+    "alert": "#C23E19",
+    "quiet": "#515A72"
+  },
+  "handle": "@reaprotect",
+  "url": "reaprotect.com"
+}

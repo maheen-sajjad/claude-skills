@@ -1,0 +1,19 @@
+{
+  "id": "ai-said-secure",
+  "series": "AI said it's secure",
+  "topic": "Hidden pages",
+  "slides": [
+    { "kind": "chat", "question": "Is my hiring portal secure?", "answer": "Yes! Login protection is enabled. ✅" },
+    { "kind": "punch", "text": "It wasn't." },
+    { "kind": "lines", "bg": "dark", "lines": ["The login hid", "*the admin page.*"] },
+    { "kind": "lines", "bg": "dark", "lines": ["It didn't lock", "*the uploaded CVs.*"] },
+    { "kind": "lines", "lines": ["Anyone with", "*the direct link*", "can open them."] },
+    { "kind": "punch", "bg": "accent", "text": "Test it:", "shake": false },
+    { "kind": "step", "n": 1, "lines": ["Log out."] },
+    { "kind": "step", "n": 2, "lines": ["Paste a private", "file link into", "*your browser.*"], "typed": { "text": "yourportal.com/uploads/cv-1042.pdf", "label": "LOGGED OUT" } },
+    { "kind": "lines", "bg": "alert", "lines": ["The server", "should say *NO.*"] },
+    { "kind": "lines", "bg": "brand", "lines": ["Confidence", "*isn't*", "competence."] },
+    { "kind": "chip", "chip": "➤ SEND THIS", "lines": ["to whoever", "built your", "*portal.*"] }
+  ],
+  "outro": { "tagline": "What's at risk on *your site?*", "cta": "Follow us on X at *@reaprotect*" }
+}
